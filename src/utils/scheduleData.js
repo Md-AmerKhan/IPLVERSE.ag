@@ -1,0 +1,22 @@
+export const MATCH_SCHEDULE = [
+  { id: 1, date: "Mar 28 (Sat)", team1: "RCB", team2: "SRH", venue: "M. Chinnaswamy Stadium, Bengaluru", time: "7:30 PM" },
+  { id: 2, date: "Mar 29 (Sun)", team1: "MI", team2: "KKR", venue: "Wankhede Stadium, Mumbai", time: "7:30 PM" },
+  { id: 3, date: "Mar 30 (Mon)", team1: "RR", team2: "CSK", venue: "Barsapara Stadium, Guwahati", time: "7:30 PM" },
+  { id: 4, date: "Mar 31 (Tue)", team1: "PBKS", team2: "GT", venue: "New PCA Stadium, Mullanpur (Chandigarh)", time: "7:30 PM" },
+  { id: 5, date: "Apr 1 (Wed)", team1: "LSG", team2: "DC", venue: "Ekana Cricket Stadium, Lucknow", time: "7:30 PM" },
+  { id: 6, date: "Apr 2 (Thu)", team1: "KKR", team2: "SRH", venue: "Eden Gardens, Kolkata", time: "7:30 PM" },
+  { id: 7, date: "Apr 3 (Fri)", team1: "CSK", team2: "PBKS", venue: "MA Chidambaram Stadium, Chennai", time: "7:30 PM" },
+  { id: 8, date: "Apr 4 (Sat)", team1: "DC", team2: "MI", venue: "Arun Jaitley Stadium, Delhi", time: "3:30 PM" },
+  { id: 9, date: "Apr 4 (Sat)", team1: "GT", team2: "RR", venue: "Narendra Modi Stadium, Ahmedabad", time: "7:30 PM" },
+  { id: 10, date: "Apr 5 (Sun)", team1: "SRH", team2: "LSG", venue: "Rajiv Gandhi Intl. Stadium, Hyderabad", time: "3:30 PM" },
+  { id: 11, date: "Apr 5 (Sun)", team1: "RCB", team2: "CSK", venue: "M. Chinnaswamy Stadium, Bengaluru", time: "7:30 PM" },
+  { id: 12, date: "Apr 6 (Mon)", team1: "KKR", team2: "PBKS", venue: "Eden Gardens, Kolkata", time: "7:30 PM" },
+  { id: 13, date: "Apr 7 (Tue)", team1: "RR", team2: "MI", venue: "Barsapara Stadium, Guwahati", time: "7:30 PM" },
+  { id: 14, date: "Apr 8 (Wed)", team1: "DC", team2: "GT", venue: "Arun Jaitley Stadium, Delhi", time: "7:30 PM" },
+  { id: 15, date: "Apr 9 (Thu)", team1: "KKR", team2: "LSG", venue: "Eden Gardens, Kolkata", time: "7:30 PM" },
+  { id: 16, date: "Apr 10 (Fri)", team1: "RR", team2: "RCB", venue: "Barsapara Stadium, Guwahati", time: "7:30 PM" },
+  { id: 17, date: "Apr 11 (Sat)", team1: "PBKS", team2: "SRH", venue: "New PCA Stadium, Mullanpur (Chandigarh)", time: "3:30 PM" },
+  { id: 18, date: "Apr 11 (Sat)", team1: "CSK", team2: "DC", venue: "MA Chidambaram Stadium, Chennai", time: "7:30 PM" },
+  { id: 19, date: "Apr 12 (Sun)", team1: "LSG", team2: "GT", venue: "Ekana Cricket Stadium, Lucknow", time: "3:30 PM" },
+  { id: 20, date: "Apr 12 (Sun)", team1: "MI", team2: "RCB", venue: "Wankhede Stadium, Mumbai", time: "7:30 PM" }
+];
